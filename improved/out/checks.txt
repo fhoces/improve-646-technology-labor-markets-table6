@@ -1,0 +1,49 @@
+PASS	A1 ratio beta/sqrt(gamma) vs TargetCoeffs 'Ratio 10yr' OLS (rel. diff < 0.5%)	ours=-0.5365386	authors=-0.5365386	
+PASS	A2 raw spill coefficient vs TargetCoeffs 'Z 10yr' OLS (rel. diff < 0.5%)	ours=0.2127942	authors=0.2127942	
+PASS	A3 N of Table 2 col 4	ours=137192	authors=137192	
+PASS	A4 Table 2 col 4 coefficient meanE rounds to printed	ours=-8.0235	authors=-8.02	
+FAIL	A5 Table 2 col 4 s.e. meanE, frozen rule (own G per part), rounds to printed	ours=2.0412	authors=2.05	
+DIAG	A5b s.e. meanE, reghdfe-style smallest-G factor (diagnostic, chosen after seeing A5)	ours=2.0467	authors=2.05	rounds equal
+PASS	A4 Table 2 col 4 coefficient dispE rounds to printed	ours=4.6435	authors=4.64	
+FAIL	A5 Table 2 col 4 s.e. dispE, frozen rule (own G per part), rounds to printed	ours=1.8522	authors=1.86	
+DIAG	A5b s.e. dispE, reghdfe-style smallest-G factor (diagnostic, chosen after seeing A5)	ours=1.8572	authors=1.86	rounds equal
+PASS	A4 Table 2 col 4 coefficient spill rounds to printed	ours=10.6192	authors=10.6	
+PASS	A5 Table 2 col 4 s.e. spill, frozen rule (own G per part), rounds to printed	ours=1.7810	authors=1.78	
+DIAG	A5b s.e. spill, reghdfe-style smallest-G factor (diagnostic, chosen after seeing A5)	ours=1.7810	authors=1.78	rounds equal
+PASS	A6 within R2 rounds to printed	ours=0.0070	authors=0.007	
+PASS	A7 test 8d (must fail to equal): mean coefficient without concentration differs from -8.02	ours=-4.197	authors=-8.02	
+PASS	B1 baseline: occupation rows identical in keys	ours=1881	authors=1881	
+PASS	B2 baseline: max|diff| dlog_L_of < 1e-6	ours=4.66e-07	authors=0	
+FAIL	B3 baseline: max|diff| dlog_W_of < 1e-6	ours=1.10e-06	authors=0	
+PASS	B4 baseline: max|diff| dlog_L_of_fixedZZ < 1e-6	ours=2.54e-07	authors=0	
+PASS	B5 baseline: max|diff| dlog_Z_f < 1e-6 (19 industries)	ours=4.26e-08	authors=0	
+PASS	B6 baseline: max|diff| aggregate dlog (Wbar, Ybar, Nbar) < 1e-6	ours=1.14e-08	authors=0	
+PASS	B1 baseline_no_product: occupation rows identical in keys	ours=1881	authors=1881	
+PASS	B2 baseline_no_product: max|diff| dlog_L_of < 1e-6	ours=3.28e-07	authors=0	
+PASS	B3 baseline_no_product: max|diff| dlog_W_of < 1e-6	ours=7.72e-07	authors=0	
+PASS	B4 baseline_no_product: max|diff| dlog_L_of_fixedZZ < 1e-6	ours=2.54e-07	authors=0	
+PASS	B5 baseline_no_product: max|diff| dlog_Z_f < 1e-6 (19 industries)	ours=4.68e-08	authors=0	
+PASS	B6 baseline_no_product: max|diff| aggregate dlog (Wbar, Ybar, Nbar) < 1e-6	ours=8.65e-09	authors=0	
+PASS	B1 eloundou_baseline: occupation rows identical in keys	ours=1881	authors=1881	
+PASS	B2 eloundou_baseline: max|diff| dlog_L_of < 1e-6	ours=3.58e-07	authors=0	
+PASS	B3 eloundou_baseline: max|diff| dlog_W_of < 1e-6	ours=8.45e-07	authors=0	
+PASS	B4 eloundou_baseline: max|diff| dlog_L_of_fixedZZ < 1e-6	ours=1.70e-07	authors=0	
+PASS	B5 eloundou_baseline: max|diff| dlog_Z_f < 1e-6 (19 industries)	ours=2.54e-08	authors=0	
+PASS	B6 eloundou_baseline: max|diff| aggregate dlog (Wbar, Ybar, Nbar) < 1e-6	ours=6.09e-09	authors=0	
+PASS	B1 baseline_with_spill: occupation rows identical in keys	ours=1881	authors=1881	
+PASS	B2 baseline_with_spill: max|diff| dlog_L_of < 1e-6	ours=2.87e-07	authors=0	
+PASS	B3 baseline_with_spill: max|diff| dlog_W_of < 1e-6	ours=6.83e-07	authors=0	
+PASS	B4 baseline_with_spill: max|diff| dlog_L_of_fixedZZ < 1e-6	ours=3.72e-07	authors=0	
+PASS	B5 baseline_with_spill: max|diff| dlog_Z_f < 1e-6 (19 industries)	ours=2.21e-09	authors=0	
+PASS	B6 baseline_with_spill: max|diff| aggregate dlog (Wbar, Ybar, Nbar) < 1e-6	ours=6.74e-10	authors=0	
+PASS	C1 Table 6 (C on the authors' model files): cells equal to the authors' table	ours=20 of 20	authors=20 of 20	
+PASS	D1 Table 6 (D on our model files): cells equal to the authors' table	ours=20 of 20	authors=20 of 20	
+PASS	MAIN Table 6 col 1 High-low education (unrounded; rule: rounds to -0.65)	ours=-0.647081	authors=-0.65	
+PASS	T8c column DropProduct must not pass the main rule	ours=-0.7138	authors=-0.65	
+PASS	T8c column Eloundou must not pass the main rule	ours=-1.2059	authors=-0.65	
+PASS	T8a no price shock (delta = 0): must not pass the main rule	ours=0.0890	authors=-0.65	
+PASS	T8b high and low swapped: must not pass the main rule	ours=0.6471	authors=-0.65	
+INFO	model ratio at nu=4.63 (authors' block, type 1)	ours=-0.535608	target=-0.536539	
+FAIL	7e (optional) nu at which the model's ratio equals the Link A ratio	ours=4.6606 (line through nu 4.60 and 4.66; just outside the bracket)	paper=4.63	model ratio is -0.5346814 at 4.60, -0.5356077 at 4.63, -0.5365215 at 4.66; target -0.5365386
+DIAG	main number at nu = 4.66 (diagnostic)	ours=-0.650325	paper=-0.65	at nu = 4.60: -0.643801
+PASS	clean copy: run_all.py from a fresh copy of code and inputs gives byte-identical model outputs, Link A table, Table 6 and the same checks	identical	identical	

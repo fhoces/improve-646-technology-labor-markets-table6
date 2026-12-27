@@ -1,0 +1,16 @@
+choice	option_taken	where_in_paper_or_code	why
+Main number	Table 6, column 1, Panel A, High - low: -0.65	Table 6, page 267; text page 265	the headline of the paper's model section; a result about AI
+Model software	GNU Octave 10.3 running the authors' five numerical files unchanged, with our driver for the main script	Code/Model (ReadMe: MATLAB R2023b)	MATLAB is licensed; the main script uses table and string types that Octave lacks
+Parameters	read from the authors' main script at run time (nu 4.63, beta 0.5, zeta 0.42, chi 1.34, psi 0.5, theta 1.34 or 1.72, labor share 0.6, delta 10 x 0.1396, elasticity of new products 0.0469)	page 264 and the notes to Table 6; script run_ge_aggregates_with_products.m	no value typed in our code
+Stand-ins	optimoptions -> optimset; contains -> strfind (ours); nansum and regress from the Octave statistics package (our versions kept but shadowed)	MATLAB toolboxes	free replacements; named in the report
+Equation solver	Octave's fsolve (not MATLAB's trust-region-dogleg) with the authors' tolerances	solve_task_wages.m	only solver available; differences of order 1e-8 expected; observed at most 1.1e-6 (wage changes, baseline)
+Industry AI ratio	matched to industries by position, as in the authors' script; order checked equal	run_ge_aggregates_with_products.m	same as the authors
+Precision in Table 6	CSV columns as single precision, w stored as single precision, group means in double	Table6OutputSimulationResults.do (import delimited default)	Stata's default storage
+Quintiles	weighted xtile with nq(5), weights w = employment share x industry employment share, all rows with an education score	Table6OutputSimulationResults.do	as the do-file
+Group means	weighted by employment share within industry (not w)	Table6OutputSimulationResults.do	as the do-file
+Rounding	round(10 x (high - low), .01)	Table6OutputSimulationResults.do	as the do-file
+Regression sample	valid_10 == 1, year >= 1910, non-missing variables, singletons of sector x year dropped	Regressions_Spillover.do, table 2 column 4	reghdfe default
+Standard errors	two-way clusters (occupation, industry); frozen rule: each part with its own G/(G-1); a smallest-G variant shown as a diagnostic	Regressions_Spillover.do	reghdfe's exact small-sample rule not stated in the package
+Standardization	standard deviations over the sample of the first regression (without spillover), stored as single precision	Regressions_Spillover.do	as the do-file
+Calibration target	ratio of raw coefficients beta / sqrt(gamma), ten-year OLS, column 4 of Table 2	page 264	as the paper
+Not rebuilt	Data/Raw to DataPanel files (PrepareData.do); the ModelData files; the authors' search for nu	ReadMe	outside the package or not needed for the main number

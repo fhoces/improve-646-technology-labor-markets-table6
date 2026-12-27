@@ -1,0 +1,4 @@
+nu 4.6000: model ratio -0.5346814
+nu 4.6300: model ratio -0.5356077
+nu 4.6600: model ratio -0.5365215
+Link A ratio -0.5365386; the line through nu 4.6 and 4.66 meets it at nu* = 4.6606 (outside the bracket); rounds to 4.66 (paper: 4.63); FAIL by the frozen rule
