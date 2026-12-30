@@ -5,8 +5,8 @@
 | Study | Technology and Labor Markets: Past, Present, and Future; Evidence from Two Centuries of Innovation |
 | Authors | Huben Liu, Dimitris Papanikolaou, Lawrence D. W. Schmidt, Bryan Seegmiller, 2025 |
 | Version used | Brookings Papers on Economic Activity, Fall 2025, pages 215 to 272, final version with comments and online appendix posted June 2026 (https://www.brookings.edu/articles/technology-and-labor-markets-past-present-and-future/) |
-| Census score before | 4 of 7: licensed software: needs Stata and Matlab; code and processed data are public |
-| Census score after | 6 of 7: Table 6 runs from the authors' processed model inputs with free software and matches in all 20 cells; marks "the authors' MATLAB code in GNU Octave", "our translation of the Stata code", "the authors' processed data" |
+| Census score before | 3 of 6: licensed software: needs Stata and Matlab; code and processed data are public |
+| Census score after | 5 of 6: Table 6 runs from the authors' processed model inputs with free software and matches in all 20 cells; marks "the authors' MATLAB code in GNU Octave", "our translation of the Stata code", "the authors' processed data" |
 | Date | 26 December 2026 |
 | Done by | Claude Opus 5.5, under the census project's improvement protocol |
 | Cost | 14.70 dollars at API list prices: 6.32 for the searches, the code and its checks and 8.38 for the second check and this repository |
@@ -41,7 +41,7 @@ All checks are in out/checks.txt, each with our number and the authors'. The tar
 - The whole chain was run again from a fresh copy of the code and inputs: the model outputs, Table 6 and the regression table were identical to the byte.
 
 ## 5. What it does not do
-- It does not rebuild the exposure measures, the industry AI patent ratios or the occupation and industry employment shares. They come as the authors' processed files, and the code that made them is not in the package. This is why the score stops at 6.
+- It does not rebuild the exposure measures, the industry AI patent ratios or the occupation and industry employment shares. They come as the authors' processed files, and the code that made them is not in the package. This is why the score stops at 5.
 - It does not rebuild the prepared panels (Data/DataPanel_*.dta) from Data/Raw; the authors' do-file PrepareData.do was not translated.
 - It does not reproduce the authors' search for the key elasticity: the model uses the printed value 4.63, as the authors' script does. Section 4 shows what a search with our runs gives.
 - It does not translate the other tables and figures of the paper, nor the instrumental-variable columns of Table 2.
