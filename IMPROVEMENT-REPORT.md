@@ -66,3 +66,7 @@ All inputs are in the authors' replication package, a free download from the Bro
 - improved/code/: driver.m and its helpers (octave/, standins/), table2_regression.py, table6.py, compare.py, run_all.py, recalibrate_nu.py.
 - improved/inputs/SOURCES.tsv: the address and checksum of every input file.
 - improved/out/: checks.txt, choices.tsv, Table 6 from our run (table6_ours.csv) and from the authors' model files (linkC_on_authors_outputs/), Table 2 column 4 (linkA/), the elasticity check (nu_recalibration.txt) and the tables of the tests (test/). The model's occupation-level output files are not included: run_all.py writes them.
+
+## Note of 29 December 2026: the 10 percent match rule
+
+On 29 December 2026 the project lead changed the census project's match rule: a re-run number matches when it is within 10 percent of the printed number and in the same direction. The condition that it also round to the printed digits was dropped, and a printed bound is compared as the printed number. The rules for a match stated in this file are those in force when it was written (within 4 percent, and in some cases rounding to the printed digits). Under the new rule the level of this study, 5 of 6, does not change.
